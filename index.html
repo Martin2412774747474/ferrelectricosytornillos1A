@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es-CO" class="is-loading">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ferreléctricos y Tornillos 1A · Ferretería en Las Nieves, Tunja</title>
+  <meta name="description" content="Ferretería en el barrio Las Nieves de Tunja. Eléctricos, plomería, herramientas, tornillería, pinturas, discos de corte y más. Pide por WhatsApp.">
+  <meta name="theme-color" content="#1b1c1e">
+  <meta property="og:title" content="Ferreléctricos y Tornillos 1A · Ferretería en Tunja">
+  <meta property="og:description" content="Todo para tus proyectos en un solo lugar. Calle 25 N° 9-35, Las Nieves, Tunja.">
+  <meta property="og:image" content="img/fachada.jpg">
+  <meta property="og:locale" content="es_CO">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HardwareStore",
+    "name": "Ferreléctricos y Tornillos 1A",
+    "image": "img/fachada.jpg",
+    "telephone": ["+573219083567", "+573115928518"],
+    "email": "ferrelectricosytornillos1a@gmail.com",
+    "taxID": "1057411509-9",
+    "sameAs": ["https://www.instagram.com/ferrelectricosytornillos1a/"],
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "16:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "14:00" }
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle 25 N° 9-35, al costado sur de la Plazoleta de Las Nieves",
+      "addressLocality": "Tunja",
+      "addressRegion": "Boyacá",
+      "addressCountry": "CO"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- ============ PANTALLA DE CARGA ============ -->
+  <div class="loader" id="loader" role="status" aria-label="Cargando la página">
+    <div class="ld-door ld-left"></div>
+    <div class="ld-door ld-right"></div>
+    <div class="ld-center">
+      <svg class="ld-gear" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="14"/><circle cx="50" cy="50" r="30"/><path d="M50 8v12M50 80v12M8 50h12M80 50h12M20 20l9 9M71 71l9 9M80 20l-9 9M29 71l-9 9"/></svg>
+      <div class="ld-logo"><img src="img/logo.png" alt="Ferreléctricos y Tornillos 1A" width="466" height="113"></div>
+      <div class="ld-tape" aria-hidden="true"><div class="ld-tape-fill" id="ldFill"></div></div>
+      <p class="ld-pct"><span id="ldPct">0</span>%</p>
+    </div>
+    <div class="ld-tools" id="ldTools" aria-hidden="true"></div>
+  </div>
+  <noscript><style>.loader { display: none; } html.is-loading { overflow: auto; }</style></noscript>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo" aria-label="Ferreléctricos y Tornillos 1A, inicio">
+        <img src="img/logo.png" alt="Ferreléctricos y Tornillos 1A" class="logo-img" width="466" height="113">
+      </a>
+      <nav class="nav" id="nav" aria-label="Menú principal">
+        <a href="#productos">Productos</a>
+        <a href="#calculadora">Calculadora</a>
+        <a href="#domicilios">Domicilios</a>
+        <a href="#local">El local</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a data-wa="consulta" href="https://wa.me/573219083567?text=Hola%2C%20quiero%20hacer%20una%20consulta" class="btn btn-sm btn-orange nav-cta" target="_blank" rel="noopener">Escríbenos</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ INICIO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg hero-bg-local" style="background-image:url('img/hero-local.jpg')" data-parallax></div>
+      <div class="hero-shade"></div>
+      <canvas class="sparks" id="sparks" aria-hidden="true"></canvas>
+      <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+      <a href="#productos" class="scroll-hint" aria-label="Bajar a productos"><span></span></a>
+      <div class="container hero-content">
+        <a href="#domicilios" class="badge reveal"><span class="dot"></span> Domicilios en Las Nieves y barrios cercanos</a>
+        <p class="eyebrow reveal">Ferretería · Las Nieves · Tunja</p>
+        <h1 class="hero-title reveal">
+          Todo para tus proyectos
+          <span class="brush">en un solo lugar</span>
+        </h1>
+        <p class="hero-text reveal">Herramientas, materiales y soluciones para tu hogar, obra o negocio. Pregunta por WhatsApp y te decimos si lo tenemos.</p>
+        <div class="hero-actions reveal">
+          <a data-wa="producto" href="https://wa.me/573219083567?text=Hola%2C%20quiero%20preguntar%20por%20un%20producto" class="btn btn-orange" target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
+            Pedir por WhatsApp
+          </a>
+          <a href="#productos" class="btn btn-ghost">Ver productos</a>
+        </div>
+        <ul class="stats reveal">
+          <li><strong data-count="9">9</strong><span>categorías de productos</span></li>
+          <li><strong data-count="40" data-plus>+40</strong><span>marcas en el local</span></li>
+          <li><strong>2026</strong><span>abiertos en Las Nieves</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CINTA ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Eléctricos</span><i>✦</i><span>Plomería</span><i>✦</i><span>Herramientas</span><i>✦</i><span>Tornillería</span><i>✦</i><span>Pinturas</span><i>✦</i><span>Pegantes</span><i>✦</i><span>Seguridad</span><i>✦</i><span>Discos de corte</span><i>✦</i><span>Construcción</span><i>✦</i>
+        <span>Eléctricos</span><i>✦</i><span>Plomería</span><i>✦</i><span>Herramientas</span><i>✦</i><span>Tornillería</span><i>✦</i><span>Pinturas</span><i>✦</i><span>Pegantes</span><i>✦</i><span>Seguridad</span><i>✦</i><span>Discos de corte</span><i>✦</i><span>Construcción</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ PRODUCTOS ============ -->
+    <section class="section" id="productos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Nuestros productos</p>
+          <h2>Lo que encuentras en 1A</h2>
+          <p>Busca lo que necesitas o toca una categoría para ver sus productos y preguntar por WhatsApp.</p>
+        </div>
+
+        <!-- Buscador de productos -->
+        <div class="search reveal" id="buscar">
+          <label for="q" class="search-label">¿Qué estás buscando?</label>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+            <input id="q" type="search" placeholder="Ej: broca, silicona, bombillo LED, chazo…" autocomplete="off" aria-describedby="searchHint">
+            <span class="search-count" id="searchCount" aria-hidden="true"></span>
+          </div>
+          <div class="search-tags" id="searchTags" aria-label="Búsquedas rápidas"></div>
+          <p class="search-hint" id="searchHint">Escribe el nombre del producto. Si no aparece, igual pregúntanos: puede que lo tengamos.</p>
+          <ul class="search-results" id="searchResults" aria-live="polite"></ul>
+        </div>
+
+        <div class="cards" id="cards"></div>
+      </div>
+    </section>
+
+    <!-- Ventana con los productos de cada categoría (la llena js/main.js) -->
+    <div class="inv" id="inv" role="dialog" aria-modal="true" aria-labelledby="invTitle" hidden>
+      <div class="inv-box">
+        <div class="inv-head">
+          <div>
+            <span class="prod-tag" id="invTag"></span>
+            <h3 id="invTitle"></h3>
+            <p id="invCount"></p>
+          </div>
+          <button type="button" class="inv-close" id="invClose" data-cerrar aria-label="Cerrar">✕</button>
+        </div>
+        <label class="inv-buscar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="invQ" placeholder="Filtrar en esta línea…" autocomplete="off" aria-label="Filtrar productos">
+        </label>
+        <ul class="inv-grid" id="invGrid"></ul>
+        <div class="inv-foot">
+          <p id="invNota">Fotos de referencia: la marca y la presentación pueden variar.</p>
+          <a class="btn btn-orange btn-sm" id="invMas" target="_blank" rel="noopener">¿No está? Pregúntanos</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ DESTACADOS (cambia de color al bajar) ============ -->
+    <section class="feature" id="destacados">
+      <div class="feature-sticky">
+        <div class="feature-visual">
+          <img src="img/cat-electricos.jpg" alt="" class="feature-img is-active" data-step-img="0">
+          <img src="img/cat-pinturas.jpg" alt="" class="feature-img" data-step-img="1" loading="lazy">
+          <img src="img/cat-plomeria.jpg" alt="" class="feature-img" data-step-img="2" loading="lazy">
+          <img src="img/cat-discos.jpg" alt="" class="feature-img" data-step-img="3" loading="lazy">
+          <span class="feature-num" id="featureNum">01</span>
+        </div>
+      </div>
+      <div class="feature-steps">
+        <article class="step" data-step="0" data-color="#f26b1d">
+          <p class="eyebrow">01 · Eléctricos</p>
+          <h3>Ilumina y conecta tu casa</h3>
+          <p>Bombillos y paneles LED, breakers, tomacorrientes, interruptores, extensiones, multitomas, cinta aislante y cajas eléctricas.</p>
+          <p class="step-brands">Mercury · Sylvania · ONIX · Zafiro</p>
+        </article>
+        <article class="step" data-step="1" data-color="#2f6fd6">
+          <p class="eyebrow">02 · Pinturas</p>
+          <h3>Dale color a tus espacios</h3>
+          <p>Vinilos, estucos, pintura en aerosol, rodillos, brochas y lijas.</p>
+          <p class="step-brands">ICO · Pinturas Super · 1A Acabados · Ultra Color · Corona</p>
+        </article>
+        <article class="step" data-step="2" data-color="#13917a">
+          <p class="eyebrow">03 · Plomería</p>
+          <h3>Agua donde la necesitas</h3>
+          <p>Tubería y accesorios de PVC, grifería, duchas eléctricas, sifones y mangueras.</p>
+          <p class="step-brands">Grival · Rioplast · Boccherini · Gerfor</p>
+        </article>
+        <article class="step" data-step="3" data-color="#c62f2f">
+          <p class="eyebrow">04 · Herramientas y corte</p>
+          <h3>Para la obra pesada</h3>
+          <p>Herramienta manual y eléctrica, brocas, discos de corte y desbaste.</p>
+          <p class="step-brands">Truper · Total · Irwin · DeWalt · Abracol</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CALCULADORA DE PINTURA ============ -->
+    <section class="section calc" id="calculadora">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Calculadora de pintura</p>
+          <h2>¿Cuánta pintura necesitas?</h2>
+          <p>Pon las medidas de tus paredes y te decimos cuántos galones llevar.</p>
+        </div>
+
+        <div class="calc-grid">
+          <form class="calc-form reveal" id="calcForm" onsubmit="return false">
+            <label>Largo de las paredes (m)
+              <span class="calc-help">Suma el ancho de todas las paredes que vas a pintar.</span>
+              <input type="number" name="largo" min="0" step="0.1" value="12" inputmode="decimal">
+            </label>
+            <label>Alto de las paredes (m)
+              <input type="number" name="alto" min="0" step="0.1" value="2.4" inputmode="decimal">
+            </label>
+            <div class="calc-row">
+              <label>Puertas
+                <input type="number" name="puertas" min="0" step="1" value="1" inputmode="numeric">
+              </label>
+              <label>Ventanas
+                <input type="number" name="ventanas" min="0" step="1" value="1" inputmode="numeric">
+              </label>
+            </div>
+            <fieldset class="calc-manos">
+              <legend>Manos de pintura</legend>
+              <label><input type="radio" name="manos" value="1"><span>1</span></label>
+              <label><input type="radio" name="manos" value="2" checked><span>2</span></label>
+              <label><input type="radio" name="manos" value="3"><span>3</span></label>
+            </fieldset>
+            <fieldset class="calc-colors" id="calcColors">
+              <legend>Color que tienes en mente</legend>
+            </fieldset>
+          </form>
+
+          <div class="calc-result reveal" aria-live="polite">
+            <div class="wall" id="wall" aria-hidden="true">
+              <div class="wall-paint" id="wallPaint"></div>
+              <div class="wall-door"></div>
+              <div class="wall-window"></div>
+              <div class="roller" id="roller"><span></span></div>
+            </div>
+            <p class="calc-area">Área a pintar: <strong id="calcArea">0 m²</strong></p>
+            <p class="calc-big"><strong id="calcGal">0</strong> <span id="calcGalLabel">galones</span></p>
+            <p class="calc-combo" id="calcCombo"></p>
+            <a class="btn btn-orange btn-full" id="calcBtn" target="_blank" rel="noopener" href="#">Pedir esta pintura</a>
+            <p class="calc-note">Cálculo aproximado: usamos 25 m² por galón en cada mano. Lo que rinde de verdad depende de la pintura y de la pared, así que confírmalo con nosotros.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DOMICILIOS ============ -->
+    <section class="section delivery" id="domicilios">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Domicilios</p>
+          <h2 data-split>Te lo llevamos a la puerta</h2>
+          <p>Llevamos tu pedido a Las Nieves, El Maldonado y los barrios cercanos, hasta 2 km del local. Pide por WhatsApp y te confirmamos el valor.</p>
+        </div>
+
+        <!-- Carretera con la moto que avanza al bajar -->
+        <div class="road" id="road" aria-hidden="true">
+          <div class="road-line"></div>
+          <div class="road-pins">
+            <span class="pin pin-start">Ferretería 1A</span>
+            <span class="pin pin-end">Tu casa u obra</span>
+          </div>
+          <svg class="moto" id="moto" viewBox="0 0 160 100">
+            <g class="wheel"><circle cx="34" cy="78" r="16"/><circle cx="34" cy="78" r="5" class="hub"/><path d="M34 62v32M18 78h32" class="spoke"/></g>
+            <g class="wheel"><circle cx="128" cy="78" r="16"/><circle cx="128" cy="78" r="5" class="hub"/><path d="M128 62v32M112 78h32" class="spoke"/></g>
+            <path class="body" d="M34 78 L58 56 H96 L112 40 H124 L132 62 L128 78 Z"/>
+            <rect class="box" x="10" y="22" width="44" height="34" rx="5"/>
+            <text x="32" y="45" text-anchor="middle" class="box-text">1A</text>
+            <circle class="helmet" cx="88" cy="20" r="11"/>
+            <path class="rider" d="M80 30 L72 56 H96 L94 34 Z"/>
+            <path class="bar" d="M100 30 L118 40"/>
+          </svg>
+        </div>
+
+        <div class="delivery-grid">
+          <ol class="how">
+            <li class="reveal"><span>1</span><div><h3>Escríbenos</h3><p>Dinos qué necesitas y a qué barrio. Puedes mandar una foto del producto.</p></div></li>
+            <li class="reveal"><span>2</span><div><h3>Te confirmamos</h3><p>Revisamos que lo tengamos y te decimos el valor del pedido y del domicilio.</p></div></li>
+            <li class="reveal"><span>3</span><div><h3>Te lo llevamos</h3><p>Recibes el pedido donde lo necesites.</p></div></li>
+            <li class="reveal note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><p><strong>Hasta dónde llegamos:</strong> Las Nieves, El Maldonado y barrios alrededor, máximo a 2 km del local. El domicilio tiene un cobro adicional que depende del monto del pedido, y hay un pedido mínimo para domicilio.</p></li>
+          </ol>
+
+          <form class="order reveal" id="orderForm">
+            <h3>Arma tu pedido</h3>
+            <p class="order-sub">Llena esto y se abre WhatsApp con el mensaje listo.</p>
+            <label>Tu nombre
+              <input type="text" name="nombre" autocomplete="name" placeholder="Ej: Carlos" required>
+            </label>
+            <label>Barrio o dirección
+              <input type="text" name="barrio" autocomplete="street-address" placeholder="Ej: Barrio El Maldonado, calle..." required>
+            </label>
+            <label>¿Qué necesitas?
+              <textarea name="pedido" rows="3" placeholder="Ej: 2 tubos PVC de 1/2, 1 galón de vinilo blanco" required></textarea>
+            </label>
+            <div class="chips" id="chips" aria-label="Agregar categoría al pedido"></div>
+            <button type="submit" class="btn btn-orange btn-full">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
+              Pedir domicilio
+            </button>
+            <p class="order-legal">Al enviar el pedido aceptas que usemos tu nombre y dirección solo para atenderlo. <a href="legal.html#datos">Política de datos</a>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POR QUÉ ============ -->
+    <section class="section why">
+      <div class="container why-grid">
+        <div class="why-item reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20"/><path d="m15 24 6 6 12-13"/></svg>
+          <h3>Buena calidad</h3>
+          <p>Trabajamos con marcas reconocidas que puedes ver en el local.</p>
+        </div>
+        <div class="why-item reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="13" rx="14" ry="5"/><path d="M10 13v8c0 2.8 6.3 5 14 5s14-2.2 14-5v-8M10 21v8c0 2.8 6.3 5 14 5s14-2.2 14-5v-8M10 29v6c0 2.8 6.3 5 14 5s14-2.2 14-5v-6"/></svg>
+          <h3>Precios competitivos</h3>
+          <p>Pregunta el precio por WhatsApp antes de venir.</p>
+        </div>
+        <div class="why-item reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22 14 14l8 4 6-4 14 10-8 8M14 14l-8 8 12 12 4-2M22 18l-6 6 4 4 6-6 8 6"/></svg>
+          <h3>Atención personalizada</h3>
+          <p>Te ayudamos a escoger lo que necesitas para tu arreglo u obra.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARCAS ============ -->
+    <section class="section brands" id="marcas">
+      <div class="container section-head reveal">
+        <p class="eyebrow">Marcas</p>
+        <h2>Marcas que encuentras con nosotros</h2>
+      </div>
+      <div class="brand-rows">
+        <div class="brand-row"><div class="brand-track" data-brands="Mercury|Sylvania|ONIX|Grival|Rioplast|Boccherini|Truper|Total|Irwin|DeWalt|Abracol|Corona"></div></div>
+        <div class="brand-row reverse"><div class="brand-track" data-brands="ICO|Pinturas Super|1A Acabados|Ultra Color|SinteSolda|Afix|Gerfor|Elastcol|Caseli|Globy|Segurex|Diablo Rojo|Zafiro|Duffer|Luminet|Titanium|Osblack|Cellux|3M|Sodi|Bellota|Boxer|G&amp;D|Pintubón|Supermastik|Formax|Inafer|Herragro|Titan|Caudal"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ EL LOCAL ============ -->
+    <section class="section local" id="local">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">El local</p>
+          <h2>Ven y visítanos</h2>
+          <p>Estamos al costado sur de la Plazoleta de Las Nieves.</p>
+        </div>
+        <div class="gallery">
+          <figure class="g-big curtain"><img src="img/fachada.jpg" alt="Fachada de Ferreléctricos y Tornillos 1A" loading="lazy"></figure>
+          <figure class="curtain"><img src="img/local-64.jpg" alt="Exhibidor de brocas Irwin" loading="lazy"></figure>
+          <figure class="curtain"><img src="img/local-1.jpg" alt="Pared de herramientas y eléctricos" loading="lazy"></figure>
+          <figure class="curtain"><img src="img/local-2.jpg" alt="Pinturas en galón y cuñete" loading="lazy"></figure>
+          <figure class="curtain"><img src="img/local-66.jpg" alt="Discos de corte y desbaste" loading="lazy"></figure>
+          <figure class="curtain"><img src="img/local-35.jpg" alt="Accesorios de PVC sanitario" loading="lazy"></figure>
+          <figure class="curtain"><img src="img/local-52.jpg" alt="Pintura en aerosol y guantes" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PREGUNTAS FRECUENTES ============ -->
+    <section class="section faq" id="preguntas">
+      <div class="container faq-grid">
+        <div class="section-head reveal">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2>Lo que más nos preguntan</h2>
+          <p>¿No encuentras tu respuesta? Escríbenos y te ayudamos.</p>
+          <a data-wa="consulta" href="#" class="btn btn-orange" target="_blank" rel="noopener">Hacer otra pregunta</a>
+        </div>
+        <div class="faq-list">
+          <details class="reveal">
+            <summary>¿Cómo sé si tienen el producto que necesito?</summary>
+            <div class="faq-a"><p>Búscalo en el <a href="#buscar">buscador de productos</a> o escríbenos por WhatsApp con el nombre, la medida o una foto. Te decimos si lo tenemos y cuánto cuesta.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>¿Hacen domicilios?</summary>
+            <div class="faq-a"><p>Sí, a Las Nieves, El Maldonado y los barrios alrededor, máximo a 2 km del local. El domicilio tiene un cobro adicional que depende del monto del pedido y hay un pedido mínimo. Arma tu pedido en la sección de <a href="#domicilios">domicilios</a> y te confirmamos el valor por WhatsApp.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>¿Cuál es el horario de atención?</summary>
+            <div class="faq-a"><p>Lunes a viernes de 8:00 a. m. a 7:00 p. m., en jornada continua. Sábados de 8:00 a. m. a 4:00 p. m. Domingos y festivos de 9:00 a. m. a 2:00 p. m.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>¿Puedo cambiar o devolver un producto?</summary>
+            <div class="faq-a"><p>Sí, dentro de los 3 días siguientes a la compra. No se cambian productos en mal estado o sucios. <a href="legal.html#garantias">Ver garantías y devoluciones</a>.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>No sé cómo se llama lo que necesito, ¿qué hago?</summary>
+            <div class="faq-a"><p>Mándanos una foto de la pieza o de lo que vas a arreglar por WhatsApp. Te decimos qué necesitas y si lo tenemos.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>¿Cuánta pintura compro para mi pared?</summary>
+            <div class="faq-a"><p>Usa nuestra <a href="#calculadora">calculadora de pintura</a>: pones las medidas y te da los galones aproximados.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>¿Dónde quedan?</summary>
+            <div class="faq-a"><p>En la Calle 25 N° 9-35, al costado sur de la Plazoleta de Las Nieves, en Tunja. <a href="#ubicacion">Ver el mapa</a>.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ UBICACIÓN ============ -->
+    <section class="section contact" id="ubicacion">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Ubicación y contacto</p>
+          <h2>¿Cómo llegar?</h2>
+          <ul class="contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <div><strong>Calle 25 N° 9-35</strong><span>Al costado sur de la Plazoleta de Las Nieves · Tunja, Boyacá</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>
+              <div><strong><a href="tel:+573219083567">321 908 3567</a> · <a href="tel:+573115928518">311 592 8518</a></strong><span>Llámanos o escríbenos por WhatsApp</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <div><strong>Lun a vie 8 a. m. a 7 p. m. · Sáb 8 a. m. a 4 p. m.</strong><span>Domingos y festivos de 9 a. m. a 2 p. m. · Jornada continua</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <div><strong><a href="mailto:ferrelectricosytornillos1a@gmail.com">ferrelectricosytornillos1a@gmail.com</a></strong><span>Correo del local</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              <div><strong><a href="https://www.instagram.com/ferrelectricosytornillos1a/" target="_blank" rel="noopener">@ferrelectricosytornillos1a</a></strong><span>Síguenos en Instagram</span></div>
+            </li>
+          </ul>
+          <div class="contact-actions">
+            <a class="btn btn-orange" href="https://www.google.com/maps/search/?api=1&query=Calle+25+%239-35+Tunja+Boyac%C3%A1" target="_blank" rel="noopener">Abrir en Google Maps</a>
+            <a class="btn btn-ghost" href="tel:+573219083567">Llamar</a>
+          </div>
+        </div>
+        <div class="map reveal">
+          <iframe title="Mapa de Ferreléctricos y Tornillos 1A" src="https://www.google.com/maps?q=Calle+25+%239-35,+Tunja,+Boyac%C3%A1&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LLAMADO FINAL ============ -->
+    <section class="cta" style="--bg:url('../img/metro.jpg')">
+      <div class="container cta-inner reveal">
+        <h2>¿Necesitas algo para tu obra?</h2>
+        <p>Mándanos una foto o el nombre del producto y te respondemos.</p>
+        <a data-wa="foto" href="https://wa.me/573219083567?text=Hola%2C%20necesito%20este%20producto%3A%20" class="btn btn-dark" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#inicio" class="logo logo-footer" aria-label="Volver al inicio">
+        <img src="img/logo.png" alt="Ferreléctricos y Tornillos 1A" class="logo-img" width="466" height="113" loading="lazy">
+      </a>
+      <p>Calle 25 N° 9-35 · Las Nieves · Tunja, Boyacá</p>
+      <div class="social">
+        <a href="https://www.instagram.com/ferrelectricosytornillos1a/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a data-wa="consulta" href="https://wa.me/573219083567" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
+        </a>
+      </div>
+      <p class="footer-legal">Ferreléctricos y Tornillos 1A · NIT 1057411509-9 · <a href="mailto:ferrelectricosytornillos1a@gmail.com">ferrelectricosytornillos1a@gmail.com</a><br><a href="legal.html#datos">Política de datos</a> · <a href="legal.html#cookies">Cookies</a> · <a href="legal.html#garantias">Garantías y devoluciones</a></p>
+      <p class="copy">© <span id="year">2026</span> Ferreléctricos y Tornillos 1A</p>
+    </div>
+  </footer>
+
+  <!-- Aviso de cookies (sale la primera vez que alguien entra) -->
+  <div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a3 3 0 0 0 3.8 3.8 3 3 0 0 0 4 4 3 3 0 0 0 2 2Z"/><circle cx="8.5" cy="10.5" r="1"/><circle cx="12" cy="15" r="1"/><circle cx="16" cy="14.5" r="1"/></svg>
+    <p>Esta página no usa cookies propias. El mapa de Google sí puede guardar las suyas. <a href="legal.html#cookies">Más información</a></p>
+    <button type="button" class="btn btn-orange btn-sm" id="cookiesOk">Entendido</button>
+  </div>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a data-wa="consulta" href="https://wa.me/573219083567?text=Hola%2C%20quiero%20hacer%20una%20consulta" class="wa-float" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
